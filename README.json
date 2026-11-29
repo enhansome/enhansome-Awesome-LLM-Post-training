@@ -161,11 +161,11 @@
                 "id": 250510075,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:09:46Z",
-                "open_issues": 276,
+                "last_commit": "2026-11-28T09:34:37Z",
+                "open_issues": 279,
                 "owner": "huggingface",
                 "repo": "trl",
-                "stars": 19848,
+                "stars": 19856,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:58:09.036Z"
@@ -281,10 +281,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T02:48:32Z",
-                "open_issues": 1568,
+                "open_issues": 1576,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24378,
+                "stars": 24389,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:58:09.036Z"
@@ -362,11 +362,11 @@
                 "id": 646410686,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T04:38:40Z",
+                "last_commit": "2026-11-28T06:26:36Z",
                 "open_issues": 1277,
                 "owner": "hiyouga",
                 "repo": "LlamaFactory",
-                "stars": 76315,
+                "stars": 76317,
                 "topics": [
                   "agent",
                   "ai",
@@ -519,7 +519,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:47:29.324Z",
+    "last_updated": "2026-11-29T03:49:50.288Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Reasoning LLM Tutorial/Survey/Guide",
